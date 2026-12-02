@@ -6,6 +6,14 @@
 	"$schema": "node_modules/wrangler/config-schema.json",
 	"name": "vue-buku-catatan",
 	"compatibility_date": "2026-11-29",
+	"d1_databases": [
+  {
+    "binding": "DB",
+    "database_name": "catatan-db",
+    "database_id": "31826d69-8aa9-41e5-bba8-7fca9eb7ab5e"
+  }
+],
+
 	"main": "server/index.ts",
 	"assets": {
 		"not_found_handling": "single-page-application"
